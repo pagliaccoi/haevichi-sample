@@ -77,3 +77,6 @@ iframe {
 
 /* focus : 자기자신한테 포커스가 들어간 거
 focus-within :  자신뿐 아니라 후손한테도 포커스가 들어간 거*/
+body{
+    word-break: keep-all;
+}
